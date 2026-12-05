@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "updated_at": "2026-12-05T03:14:07.282014+00:00",
-  "total_contributions": 730,
-  "recent_contributions": 225,
+  "updated_at": "2026-12-05T05:13:09.144532+00:00",
+  "total_contributions": 765,
+  "recent_contributions": 260,
   "stage": {
     "index": 3,
     "name": "Mature",
     "next": {
       "name": "Elder",
       "threshold": 1500,
-      "remaining": 770,
-      "progress": 0.23
+      "remaining": 735,
+      "progress": 0.265
     }
   },
   "gold": {
-    "count": 3,
-    "remaining": 20
+    "count": 4,
+    "remaining": 1235
   },
   "current_weeks": 3,
   "record_weeks": 4,
@@ -25,22 +25,22 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.5073536241867163
+      "share": 0.5291169733248304
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.3252657014133101
+      "share": 0.30919439427716455
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "share": 0.13323344197944564
+      "share": 0.12922860725969323
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "share": 0.03414723242052794
+      "share": 0.03246002513831187
     }
   ]
 }
