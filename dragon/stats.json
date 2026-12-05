@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "updated_at": "2026-12-05T19:18:52.677948+00:00",
-  "total_contributions": 848,
-  "recent_contributions": 343,
+  "updated_at": "2026-12-05T23:50:34.431460+00:00",
+  "total_contributions": 852,
+  "recent_contributions": 347,
   "stage": {
     "index": 3,
     "name": "Mature",
     "next": {
       "name": "Elder",
       "threshold": 1500,
-      "remaining": 652,
-      "progress": 0.348
+      "remaining": 648,
+      "progress": 0.352
     }
   },
   "gold": {
     "count": 4,
-    "remaining": 1152
+    "remaining": 1148
   },
   "current_weeks": 3,
   "record_weeks": 4,
