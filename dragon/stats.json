@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-10T14:59:13.088765+00:00",
+  "updated_at": "2026-12-10T16:03:38.465374+00:00",
   "total_contributions": 1208,
   "recent_contributions": 583,
   "stage": {
@@ -25,22 +25,22 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.49371495448181635
+      "share": 0.4937100088845841
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.40976604139358735
+      "share": 0.40977004415412327
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "share": 0.052360985510489906
+      "share": 0.0523614969937883
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "share": 0.04415801861410649
+      "share": 0.044158449967504274
     }
   ]
 }
