@@ -13,22 +13,22 @@
 <feColorMatrix in="hue" type="saturate" values="0.703" result="paint"/>
 <feColorMatrix in="SourceGraphic" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  4 -8 4 0 -.08" result="red"/>
 <feComposite in="paint" in2="red" operator="in"/>
-</filter><clipPath id="panel-0"><rect x="0" y="0.000" width="800" height="303.766"/></clipPath><filter id="language-1" color-interpolation-filters="sRGB">
+</filter><clipPath id="panel-0"><rect x="0" y="0.000" width="800" height="302.634"/></clipPath><filter id="language-1" color-interpolation-filters="sRGB">
 <feColorMatrix in="SourceGraphic" type="hueRotate" values="43.245" result="hue"/>
 <feColorMatrix in="hue" type="saturate" values="0.703" result="paint"/>
 <feColorMatrix in="SourceGraphic" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  4 -8 4 0 -.08" result="red"/>
 <feComposite in="paint" in2="red" operator="in"/>
-</filter><clipPath id="panel-1"><rect x="0" y="303.266" width="800" height="274.524"/></clipPath><filter id="language-2" color-interpolation-filters="sRGB">
+</filter><clipPath id="panel-1"><rect x="0" y="302.134" width="800" height="274.417"/></clipPath><filter id="language-2" color-interpolation-filters="sRGB">
 <feColorMatrix in="SourceGraphic" type="hueRotate" values="197.321" result="hue"/>
 <feColorMatrix in="hue" type="saturate" values="0.703" result="paint"/>
 <feColorMatrix in="SourceGraphic" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  4 -8 4 0 -.08" result="red"/>
 <feComposite in="paint" in2="red" operator="in"/>
-</filter><clipPath id="panel-2"><rect x="0" y="577.290" width="800" height="37.151"/></clipPath><filter id="language-3" color-interpolation-filters="sRGB">
+</filter><clipPath id="panel-2"><rect x="0" y="576.052" width="800" height="38.049"/></clipPath><filter id="language-3" color-interpolation-filters="sRGB">
 <feColorMatrix in="SourceGraphic" type="hueRotate" values="260.000" result="hue"/>
 <feColorMatrix in="hue" type="saturate" values="0.703" result="paint"/>
 <feColorMatrix in="SourceGraphic" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  4 -8 4 0 -.08" result="red"/>
 <feComposite in="paint" in2="red" operator="in"/>
-</filter><clipPath id="panel-3"><rect x="0" y="613.942" width="800" height="26.558"/></clipPath><filter id="streak-accent" color-interpolation-filters="sRGB">
+</filter><clipPath id="panel-3"><rect x="0" y="613.600" width="800" height="26.900"/></clipPath><filter id="streak-accent" color-interpolation-filters="sRGB">
 <feColorMatrix in="SourceGraphic" type="hueRotate" values="38.000" result="hue"/>
 <feColorMatrix in="hue" type="saturate" values="1.100" result="paint"/>
 <feColorMatrix in="SourceGraphic" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  4 -8 4 0 -.08" result="red"/>
