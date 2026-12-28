@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-28T15:18:20.538632+00:00",
+  "updated_at": "2026-12-28T19:07:32.053963+00:00",
   "total_contributions": 1887,
   "recent_contributions": 223,
   "stage": {
@@ -20,22 +20,22 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.4885854395297933
+      "share": 0.48857229743113045
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.37179177708392386
+      "share": 0.3718086747926527
     },
     {
       "name": "Luau",
       "color": "#00A2FF",
-      "share": 0.08243582198670638
+      "share": 0.08243360460645259
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "share": 0.05718696139957649
+      "share": 0.05718542316976419
     }
   ]
 }
