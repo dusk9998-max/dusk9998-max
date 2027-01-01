@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updated_at": "2027-01-01T08:27:05.250187+00:00",
-  "total_contributions": 1987,
-  "recent_contributions": 106,
+  "updated_at": "2027-01-01T17:29:37.760501+00:00",
+  "total_contributions": 1989,
+  "recent_contributions": 108,
   "stage": {
     "index": 4,
     "name": "Elder",
@@ -10,7 +10,7 @@
   },
   "gold": {
     "count": 4,
-    "remaining": 13
+    "remaining": 11
   },
   "current_weeks": 7,
   "record_weeks": 7,
@@ -20,22 +20,22 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.46129592825766563
+      "share": 0.4609438102345236
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.407743746479798
+      "share": 0.4081958295969649
     },
     {
       "name": "Luau",
       "color": "#00A2FF",
-      "share": 0.07732134970261766
+      "share": 0.07726232849922919
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "share": 0.053638975559918686
+      "share": 0.053598031669282446
     }
   ]
 }
